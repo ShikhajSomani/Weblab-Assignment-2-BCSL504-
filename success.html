@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg-animation"></div>
+
+    <div class="success-card">
+        <h2 class="title">✔ Form Submitted Successfully</h2>
+
+        <div class="output">
+            <p><strong>Name:</strong> <span id="outName"></span></p>
+            <p><strong>Phone:</strong> <span id="outPhone"></span></p>
+            <p><strong>Email:</strong> <span id="outEmail"></span></p>
+            <p><strong>Gender:</strong> <span id="outGender"></span></p>
+            <p><strong>Address:</strong> <span id="outAddress"></span></p>
+        </div>
+
+        <a href="index.html">
+            <button class="btn">Submit New Form</button>
+        </a>
+    </div>
+
+    <script>
+        const url = new URLSearchParams(window.location.search);
+
+        document.getElementById("outName").textContent = url.get("name");
+        document.getElementById("outPhone").textContent = url.get("phone");
+        document.getElementById("outEmail").textContent = url.get("email");
+        document.getElementById("outGender").textContent = url.get("gender");
+        document.getElementById("outAddress").textContent = url.get("address");
+    </script>
+
+</body>
+</html>
